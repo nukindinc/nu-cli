@@ -11,4 +11,4 @@ targets:
   - agent-skills
 dependencies:
   apm:
-    - nukindinc/agent-skills/skills/documentation-writer#v0.2.1
+    - nukindinc/agent-skills/skills/documentation-writer#v0.2.2
