@@ -110,10 +110,9 @@ names it `admin` instead, and a later `nu login --name NAME` renames it.
 Signing in again without `--name` keeps the name. Another person's account
 keeps its name: choose another one.
 
-Platform admins can create a tenant through the Kubernetes API. Creating
-one with `nu` requests an immediate identity sync. If the request fails,
-`nu` warns you and the platform still runs its scheduled sync. The
-`--wait` flag waits only for the default project and platform namespace.
+Platform admins can create a tenant with `nu tenant create NAME`. The
+platform picks up new tenants during its next scheduled identity sync.
+The `--wait` flag waits only for the default project and platform namespace.
 Creating a tenant does not grant membership or change the current project.
 
 **Each tenant your account belongs to is added**, and each remembers its
