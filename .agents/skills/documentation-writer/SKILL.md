@@ -2,7 +2,7 @@
 name: documentation-writer
 description: Write, edit, or review a repository's documentation, including docs pages, README and AGENTS.md prose, and documentation updates that accompany code changes. Applies the shared rules for page ownership, one source of truth, plain prose, scannable structure, and checks. Use whenever documentation is written, changed, or reviewed.
 metadata:
-  source: github.com/airohq/agent-skills
+  source: github.com/nukindinc/agent-skills
 ---
 
 # Documentation

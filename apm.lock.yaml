@@ -4,8 +4,8 @@ dependencies:
 - repo_url: nukindinc/agent-skills
   name: documentation-writer
   host: github.com
-  resolved_commit: ac6aa16fda742bb93ca03fe706884de67846e9ce
-  resolved_ref: v0.2.1
+  resolved_commit: a9e5e59fe233a20278bc1bdf0af2ca88dd6af545
+  resolved_ref: v0.2.2
   version: unknown
   virtual_path: skills/documentation-writer
   is_virtual: true
@@ -14,8 +14,8 @@ dependencies:
   - .agents/skills/documentation-writer
   - .agents/skills/documentation-writer/SKILL.md
   deployed_file_hashes:
-    .agents/skills/documentation-writer/SKILL.md: sha256:734152ca68ca1d1dc6f20f07efa8519c96b463464e4d2d6a94d4ae578fc83e1e
-  content_hash: sha256:1b2e7c3124adc67626ee283b22be3675ea7d177e7b55b077e14c78da8936b7b7
+    .agents/skills/documentation-writer/SKILL.md: sha256:aec20f0f197c61a35a0f9308475a096513f11ee9a5f83f542265895972059107
+  content_hash: sha256:f73f6bf22267b5a5eddeeec1ae7ff0b5d16c2005cfcb49e23ca5e3ce6334f6e8
 deployments:
 - kind: project-relative
   target: agent-skills
@@ -34,4 +34,4 @@ deployments:
   owners:
   - nukindinc/agent-skills/skills/documentation-writer
   active_owner: nukindinc/agent-skills/skills/documentation-writer
-  content_hash: sha256:734152ca68ca1d1dc6f20f07efa8519c96b463464e4d2d6a94d4ae578fc83e1e
+  content_hash: sha256:aec20f0f197c61a35a0f9308475a096513f11ee9a5f83f542265895972059107
